@@ -1,7 +1,28 @@
-- 👋 Hi, I’m @39Luka
-- 👀 I’m interested in gaming and programming games
-- 🌱 I’m currently learning Java and improving my coding skills
-- 💞️ I’m looking to collaborate on game development projects
-- 📫 How to reach me: Discord - 39Luka#4284
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: I love gaming and working on creative projects in my free time!
+# Hi, I'm Silvia
+
+I'm a software development technician and currently a Computer Engineering student, interested in software engineering, application development and game development.
+
+Java is my main programming language, but I enjoy exploring different technologies and working across various areas of software development.
+
+## Languages
+
+- **Main:** Java
+- **Also worked with:** JavaScript, Kotlin, Bash, Python, C++, GDScript
+- **Currently interested in learning:** PHP
+
+## Technologies & Tools
+
+- **Backend:** Spring Boot
+- **Frontend:** React
+- **Mobile:** Android Studio, Jetpack Compose
+- **Game Development:** Godot
+- **Databases:** MySQL, MariaDB
+- **Tools:** Git, GitHub
+
+## Currently
+
+Continuing to improve my software development skills, exploring new technologies and working on personal projects.
+
+## Contact
+
+- Discord: `39Luka#4284`
